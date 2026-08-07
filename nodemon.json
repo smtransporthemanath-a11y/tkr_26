@@ -1,0 +1,6 @@
+{
+  "watch": ["api"],
+  "ext": "ts,json",
+  "ignore": ["api/**/*.spec.ts", "api/utils/seed.ts"],
+  "exec": "tsx api/index.ts"
+}
